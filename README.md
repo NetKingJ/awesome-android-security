@@ -263,6 +263,7 @@
 * [Nox Player](https://kr.bignox.com/) : Android Virtual Emulator
 * [Samsung Open Source](https://opensource.samsung.com/main) : Kernel, Platform Open Source
 * [SamFw](https://samfw.com/) : [Web] Android Firmware
+* [FirmwareIndex](https://firmwareindex.com/) : [Web] Samsung Firmware Build History, Open Data
 * [Frija](https://github.com/SlackingVeteran/frija/releases) : [Software] Android Firmware
 
 #### Etc
